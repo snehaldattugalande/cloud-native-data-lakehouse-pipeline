@@ -19,7 +19,7 @@ This repository contains a modular pipeline that:
 5. Orchestrates workflow with Airflow, including retry and monitoring
 6. Provides connectors for Azure Synapse / Redshift downstream analytics
 
-## Resume-style Highlights
+## Highlights
 
 - Built scalable ETL pipelines using PySpark and Databricks to process structured and semi-structured datasets
 - Designed medallion architecture (Bronze, Silver, Gold layers) using Delta Lake on AWS S3
@@ -78,7 +78,4 @@ python scripts/run_pipeline.py
 
 See `docs/databricks_deployment.md` for a full Databricks deployment and runtime configuration guide.
 
-## Notes
 
-- For Databricks deployment, upload the `etl/` package and use `databricks connect` or a notebook to call `etl.pipeline.run_data_lakehouse_pipeline()`.
-- For Azure Synapse/Redshift integration, customize warehouse credentials in `etl/config.py` or environment variables.
