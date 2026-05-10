@@ -49,7 +49,7 @@ graph LR
 6. The final Gold dataset is published to Azure Synapse and optionally Redshift.
 7. BI tools query the warehouse for reporting.
 
-## Notes
+
 
 - The architecture supports CDC by merging incoming records into the Bronze and Silver Delta tables.
 - Delta Lake enables ACID-safe updates, schema evolution, and performant reads.
